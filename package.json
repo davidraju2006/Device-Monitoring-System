@@ -1,0 +1,19 @@
+{
+  "name": "monitoring-server",
+  "version": "1.0.0",
+  "description": "Central monitoring server for client agents",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.1",
+    "ws": "^8.14.2"
+  },
+  "keywords": ["monitoring", "websocket", "server"],
+  "author": "",
+  "license": "ISC"
+}
